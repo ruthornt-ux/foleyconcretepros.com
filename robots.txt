@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://foleyconcretepros.com/sitemap.xml
